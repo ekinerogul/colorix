@@ -2,6 +2,8 @@
 
 A gradient-sorting puzzle game. Each chapter is a different color and polygon shape — sort the tiles so the color flows smoothly from lightest to darkest.
 
+[Latest CI Run](https://github.com/ekinerogul/colorix/actions/runs/22313595214)
+
 ## Run
 
 ```bash
