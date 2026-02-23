@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Colorix</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div id="app">
+    <div id="hud"></div>
+    <canvas id="game-canvas"></canvas>
+    <div id="overlay"></div>
+  </div>
+  <canvas id="palette-canvas"></canvas>
+  <div id="cycle-complete">
+    <p id="cycle-complete-text"></p>
+    <p class="cycle-hint">Tap to continue</p>
+  </div>
+  <div id="epilogue">
+    <p>Mathematically, there is no upper limit to sides.</p>
+    <p>As sides approach infinity, a polygon becomes an apeirogon —</p>
+    <p>and looks like a circle.</p>
+    <p class="cycle-hint">Tap to continue</p>
+  </div>
+  <div id="intro">
+    <div class="intro-content">
+      <h1>Hello</h1>
+      <button id="start-btn">Start</button>
+    </div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
